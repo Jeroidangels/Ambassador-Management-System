@@ -6,7 +6,7 @@ A working front-end demo of the ambassador dashboard, for internal review. It co
 
 ## Open it
 
-- **Online:** the live demo is published with GitHub Pages at `https://<github-user>.github.io/<repo-name>/` (the link is in the repository's About box).
+- **Online:** <https://jeroidangels.github.io/Ambassador-Management-System/> (published with GitHub Pages from the `main` branch).
 - **On your computer:** download or clone this repository, then open `index.html` in Chrome, Edge, Safari or Firefox.
 - **Share a link:** drag the whole `demo` folder onto <https://app.netlify.com/drop>. You get a public link in a few seconds. Vercel and GitHub Pages also work, because it is plain static files with no build step.
 
